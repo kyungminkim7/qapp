@@ -12,12 +12,8 @@ class qappRecipe(ConanFile):
     exports_sources = "CMakeLists.txt", "src/*"
 
     default_options = {
-        "qt/*:shared": True,
-        "qt/*:openssl": False,
-        "qt/*:qtwayland": True,
-        "qt/*:with_egl": True,
-        "qt/*:with_pq": False,
-        "qt/*:with_x11": False,
+        "qt/*:shared": False,
+        "qt/*:with_x11": True,
     }
 
     def layout(self):

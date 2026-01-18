@@ -8,6 +8,7 @@ find_package(Qt6 CONFIG REQUIRED COMPONENTS
     Core
     Gui
     Widgets
+    GuiPrivate
 )
 
 qt_standard_project_setup()
@@ -85,4 +86,6 @@ target_link_libraries(qapp PRIVATE
     Qt6::Core
     Qt6::Gui
     Qt6::Widgets
+    Qt6::QXcbIntegrationPlugin
+    Qt6::GuiPrivate
 )
